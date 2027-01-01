@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hidden links Pakistan</title>
+<meta name="description" content="Pakistan ki sarkari websites ke kam mashhoor public pages aur files, har link ek button ke sath.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f4f4f4);--dim:light-dark(#595959,#adadad);--line:light-dark(#d4d4d4,#3a3a3a);--red:#e4002b;--redtxt:light-dark(#c80026,#ff6178)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+header{background:var(--red);color:#fff}
+h1,h2,.num{font-stretch:112%;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}
+header p{max-width:60ch;margin:14px 0 24px}
+label{font-weight:600;display:block;margin-bottom:6px}
+input,select{width:100%;min-height:48px;font:inherit;padding:0 14px;border:2px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink)}
+header input{border-color:#111;background:#fff;color:#111;max-width:720px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1463ff;outline-offset:2px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:2px solid var(--ink);overflow-x:auto;display:flex;padding:0 max(5vw,16px)}
+nav a{flex:none;padding:13px 20px 11px 0;color:inherit;text-decoration:none;font-weight:600}
+nav a:hover{color:var(--redtxt)}
+section{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:16px 40px;border-top:6px solid var(--ink);padding:18px 0 52px}
+.num{font-size:clamp(48px,7vw,84px);color:var(--redtxt)}
+h2{font-size:26px}
+ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+li b{display:block;font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+li span{color:var(--dim);font-size:15px;overflow-wrap:anywhere}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;background:var(--red);color:#fff;font:700 16px Archivo,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#111;box-shadow:inset 0 0 0 2px #fff}
+.tools{display:grid;grid-template-columns:2fr 1.4fr 1fr;gap:14px;margin-bottom:12px}
+#more{margin-top:20px}
+.note{color:var(--dim);font-size:15px;margin:10px 0}
+[hidden]{display:none!important}
+footer{border-top:6px solid var(--ink)}
+@media(max-width:760px){section{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:minmax(0,1fr)}.num{font-size:48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>Pakistan ke hidden links</h1>
+<p>Sarkari websites ke woh public pages aur files jo aasani se nahi milte. Button dabayein, link naye tab mein khul jayega.</p>
+<label for="q">Kya dhoond rahe hain?</label>
+<input id="q" type="search" placeholder="Misaal: census, past papers, zameen" autocomplete="off">
+</div></header>
+<nav id="nav" aria-label="Topics"></nav>
+<main class="band"><div class="in">
+<p id="none" class="note" hidden>Upar ke links mein kuch nahi mila. Neeche files wali list dekhein.</p>
+<p class="note">Jin links par "test nahi ho saka" likha hai woh page banate waqt bahar ke server se nahi khule. Ho sakta hai aap ke browser mein khul jayein.</p>
+<div id="secs"></div>
+<section id="files">
+<div><div class="num" id="fn"></div><h2>PBS ki files</h2><p class="note">Pakistan Bureau of Statistics ki Excel, PDF aur raw data files.</p></div>
+<div>
+<div class="tools">
+<div><label for="fq">File dhoondein</label><input id="fq" type="search" placeholder="Misaal: punjab districts" autocomplete="off"></div>
+<div><label for="ft">Topic</label><select id="ft"><option value="">Sab topics</option></select></div>
+<div><label for="fk">Qisam</label><select id="fk"><option value="">Sab</option><option value="x">Excel</option><option value="p">PDF</option><option value="d">Raw data / ZIP</option></select></div>
+</div>
+<p class="note" id="fc" aria-live="polite"></p>
+<ul id="fl"></ul>
+<button class="btn" id="more" type="button">Aur files dikhayein</button>
+</div></section>
+</div></main>
+<footer class="band"><div class="in note">Yeh sarkari website nahi hai. Yahan sirf public links hain aur asal files unhi websites par hain. Koi link band ho to us ka pata <a href="https://web.archive.org" target="_blank" rel="noopener noreferrer" style="color:inherit">web.archive.org</a> par daal kar purani copy dekhein. List January 2027 mein bani.</div></footer>
+<script src="links.js"></script>
+<script src="files.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const row=(name,sub,url)=>{
+  const li=el('li'),d=el('div'),a=el('a','btn','Kholein');
+  d.append(el('b','',name),el('span','',sub));
+  a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Kholein: '+name);
+  li.append(d,a);return li};
+const words=s=>s.toLowerCase().split(/\s+/).filter(Boolean);
+const hit=(t,w)=>w.every(x=>t.includes(x));
+const secs=SECTIONS.map(([title,id,links])=>{
+  const s=el('section'),h=el('div'),n=el('div','num',links.length),ul=el('ul');
+  s.id=id;h.append(n,el('h2','',title));
+  const items=links.map(([a,b,u,x])=>{const li=row(a,b+(x?' · test nahi ho saka':''),u);ul.append(li);return{li,t:(title+' '+a+' '+b+' '+u).toLowerCase()}});
+  s.append(h,ul);$('secs').append(s);
+  const l=el('a','',title);l.href='#'+id;$('nav').append(l);
+  return{s,n,items}});
+const fa=el('a','','PBS ki files');fa.href='#files';$('nav').append(fa);
+const kind=f=>/\.xlsx?$/i.test(f)?'x':/\.pdf$/i.test(f)?'p':'d';
+const nice=f=>{let n=f.split('/').pop();try{n=decodeURIComponent(n)}catch{}return n};
+const files=FILES.map(([t,l,f])=>{const n=nice(f);return{t,l:l||n,n,u:BASE+f,k:kind(f),s:(TOPICS[t]+' '+l+' '+n.replace(/[_-]+/g,' ')+' '+n).toLowerCase()}});
+TOPICS.forEach((t,i)=>{const o=el('option','',t);o.value=i;$('ft').append(o)});
+$('fn').textContent=files.length.toLocaleString('en');
+let found=[],shown=0;
+const more=()=>{
+  $('fl').append(...found.slice(shown,shown+50).map(f=>row(f.l,TOPICS[f.t]+(f.l===f.n?'':' · '+f.n),f.u)));
+  shown=Math.min(shown+50,found.length);
+  $('fc').textContent=found.length?found.length.toLocaleString('en')+' files mein se '+shown.toLocaleString('en')+' nazar aa rahi hain':'Koi file nahi mili. Doosra lafz likh kar dekhein.';
+  $('more').hidden=shown>=found.length};
+const filter=()=>{
+  const w=words($('fq').value),t=$('ft').value,k=$('fk').value;
+  found=files.filter(f=>(t===''||f.t===+t)&&(!k||f.k===k)&&hit(f.s,w));
+  shown=0;$('fl').replaceChildren();more()};
+$('q').oninput=()=>{
+  const w=words($('q').value);let any=0;
+  for(const{s,n,items}of secs){let c=0;for(const i of items){const ok=hit(i.t,w);i.li.hidden=!ok;c+=ok}s.hidden=!c;n.textContent=c;any+=c}
+  $('none').hidden=any>0;$('fq').value=$('q').value;filter()};
+$('fq').oninput=$('ft').onchange=$('fk').onchange=filter;
+$('more').onclick=more;
+filter();
+}
+</script>
+</body>
+</html>
