@@ -47,26 +47,5 @@ const SECTIONS = [
 ["Mirpurkhas registry numbers","Last updated 2020","https://sindhzameen.gos.pk/asrkhi/mpk_dashboard.aspx"],
 ["Shaheed Benazirabad registry numbers","Last updated 2020","https://sindhzameen.gos.pk/asrkhi/sba_dashboard.aspx"],
 ["Sukkur registry numbers","Last updated 2019","https://sindhzameen.gos.pk/asrkhi/sukkur_dashboard.aspx"],
-["Karachi court case numbers","Property cases. Last updated 2021","https://sindhzameen.gos.pk/demo_Registries/RegistryDashboard_l.aspx"]]],
-["Not tested","not-tested",[
-["Punjab air quality","Works only inside Pakistan","https://aqi.punjab.gov.pk/"],
-["Punjab schools","School numbers by district","https://sis.punjab.gov.pk/dashboard"],
-["Punjab vaccination","Vaccine data","https://openpunjab.pesrp.edu.pk/"],
-["Food security","Wheat, sugar, pulses and vegetables","https://pfsis.fsp.gov.pk/dashboards/"],
-["Government bill tracking","Accountant General dashboards","https://fabs.gov.pk/GOP.html"],
-["Sindh disaster dashboard","Sindh disaster management","https://dmis-pdma.gos.pk/"],
-["Sindh health dashboard","Health department data","https://shis.sindhealth.pk/"],
-["Hyderabad registry numbers","Sindh land records","https://sindhzameen.gos.pk/asrkhi/hyd_dashboard.aspx"],
-["Electricity load management","Power supply by company","https://www.pitc.com.pk/index.php/load-management-dashboard"],
-["KP open data","Khyber Pakhtunkhwa datasets","https://opendata.kp.gov.pk/"],
-["State Bank EasyData","Money sent home, prices and more","https://easydata.sbp.org.pk"],
-["State Bank Data Matrix","Find official economic data","https://datamatrix.sbp.org.pk/"],
-["PMD live rain radar","Islamabad and Karachi radar. The site checks that you are a person","https://radar.weather.gov.pk/"],
-["Flood office rain radar","Rain radar pictures","https://ffd.pmd.gov.pk/radar"],
-["Earthquake centre","National seismic monitoring","https://seismic.pmd.gov.pk/"],
-["Crop market prices (Punjab)","Daily mandi rates","https://www.amis.pk/"],
-["Workers going abroad","Overseas employment numbers","https://beoe.gov.pk/"],
-["Karachi Port: ships at port","Blocked our test computer","https://kpt.gov.pk/pages/54/ship-on-port"],
-["Karachi Port: statistics","Cargo and ship numbers","https://kpt.gov.pk/pages/21/port-statistics"],
-["Climate change dashboards","Ministry of Climate Change","https://mocc.gov.pk/Detail/Zjg5OGI3NjgtYjA2NS00YTgyLWEyYTAtZjcxY2IzYWZlN2Q5"]]]
+["Karachi court case numbers","Property cases. Last updated 2021","https://sindhzameen.gos.pk/demo_Registries/RegistryDashboard_l.aspx"]]]
 ];
