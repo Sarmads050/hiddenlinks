@@ -1,5 +1,27 @@
 // Har link: [naam, tafseel, pata]. Aakhir mein 1 ho to matlab: link test nahi ho saka. Naya link add karna ho to isi tarah ek line barha dein.
 const SECTIONS = [
+["Live dashboards","dashboards",[
+["HIES / PSLM Dashboard","Taleem, sehat, ghar ka survey data. Form aaye to Skip dabayein","https://pslm-sdgs.data.gov.pk/"],
+["Balochistan school statistics","Schools aur daakhlay ke numbers","https://sed.gob.pk/data-reports.html"],
+["Balochistan flood 2022 school dashboard","Sailab ke baad schools ka jaiza","https://emis.gob.pk/NeedAssessment/NeedAssessmentDashBoard.aspx"],
+["Dam water levels","Tarbela aur Mangla","https://ffd.pmd.gov.pk/dams"],
+["Darya ka live bahao","PMD Flood Forecasting Division","https://ffd.pmd.gov.pk/river-state"],
+["Daryaon ka 3D map","Dam, barrage aur bahao","https://ffd.pmd.gov.pk/river-state-3d"],
+["Flood monitoring dashboard","Satellite aur radar","https://ffd.pmd.gov.pk/flood-dashboard"],
+["KP ke darya","Swat aur Kabul darya","https://ffd.pmd.gov.pk/kpk/river-state"],
+["Tarbela aur Mangla forecast","Aane wale paani ka andaza","https://ffd.pmd.gov.pk/maf-forecast"],
+["Karachi registry statistics","Sindh Zameen, purana data (2021)","https://sindhzameen.gos.pk/asrkhi/khi_dashboard.aspx"],
+["Larkana registry statistics","Sindh Zameen, purana data (2020)","https://sindhzameen.gos.pk/asrkhi/lrk_dashboard.aspx"],
+["Mirpurkhas registry statistics","Sindh Zameen, purana data (2020)","https://sindhzameen.gos.pk/asrkhi/mpk_dashboard.aspx"],
+["SBA registry statistics","Sindh Zameen, purana data (2020)","https://sindhzameen.gos.pk/asrkhi/sba_dashboard.aspx"],
+["Sukkur registry statistics","Sindh Zameen, purana data (2019)","https://sindhzameen.gos.pk/asrkhi/sukkur_dashboard.aspx"],
+["Karachi litigation statistics","Sindh Zameen, purana data (2021)","https://sindhzameen.gos.pk/demo_Registries/RegistryDashboard_l.aspx"],
+["Pakistan Economy Dashboard","Finance Ministry. Upar wale numbers load nahi hue thay","https://economy.finance.gov.pk/"],
+["Punjab schools dashboard","Zile se school tak data","https://sis.punjab.gov.pk/dashboard",1],
+["Food security dashboards","Gandum, cheeni, daal, sabzi","https://pfsis.fsp.gov.pk/dashboards/",1],
+["Punjab vaccination","Bachon ke teekon ka data","https://openpunjab.pesrp.edu.pk/",1],
+["Sarkari bill tracking","Accountant General dashboards","https://fabs.gov.pk/GOP.html",1],
+["Sindh disaster dashboard","PDMA Sindh","https://dmis-pdma.gos.pk/",1]]],
 ["Exams aur jobs","exams",[
 ["FPSC annual reports","FPSC ki salana reports","https://www.fpsc.gov.pk/category/annual-reports-325195046-2024-06-25",1],
 ["FPSC Annual Report 2017","CSS 2016 par examiners ke comments","https://www.fpsc.gov.pk/uploads/publications/1767173555248_Annual_Report_2017.pdf",1],
