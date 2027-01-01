@@ -1,11 +1,10 @@
-# Hidden links Pakistan
+# Pakistan Dashboards
 
 Live site: https://sarmads050.github.io/hiddenlinks/
 
-Pakistan ki sarkari websites ke kam mashhoor public pages aur files. Har link ka apna button hai.
+Public government data dashboards of Pakistan (plus the Pakistan Stock Exchange data portal). One button for each.
 
-- `index.html`: web page
-- `links.js`: chune hue links. Naya link yahan add karein.
-- `files.js`: Pakistan Bureau of Statistics ki files ki list
+- `index.html`: the web page
+- `links.js`: the list of dashboards. Add new links here.
 
-Yeh sarkari website nahi hai.
+This is not a government website.

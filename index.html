@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ur-Latn">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hidden links Pakistan</title>
-<meta name="description" content="Pakistan ki sarkari websites ke kam mashhoor public pages aur files, har link ek button ke sath.">
+<title>Pakistan Dashboards</title>
+<meta name="description" content="Public government dashboards of Pakistan. One button for each.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap" rel="stylesheet">
 <style>
@@ -39,79 +39,47 @@ li span{color:var(--dim);font-size:15px;overflow-wrap:anywhere}
 .note{color:var(--dim);font-size:15px;margin:10px 0}
 [hidden]{display:none!important}
 footer{border-top:6px solid var(--ink)}
-@media(max-width:760px){section{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:minmax(0,1fr)}.num{font-size:48px}}
+@media(max-width:760px){section{grid-template-columns:minmax(0,1fr)}.num{font-size:48px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="band"><div class="in">
-<h1>Pakistan ke hidden links</h1>
-<p>Sarkari websites ke woh public pages aur files jo aasani se nahi milte. Button dabayein, link naye tab mein khul jayega.</p>
-<label for="q">Kya dhoond rahe hain?</label>
-<input id="q" type="search" placeholder="Misaal: census, past papers, zameen" autocomplete="off">
+<h1>Pakistan dashboards</h1>
+<p>Public data pages that are hard to find. Press a button to open one in a new tab.</p>
+<label for="q">Search</label>
+<input id="q" type="search" placeholder="Example: dam, school, health" autocomplete="off">
 </div></header>
 <nav id="nav" aria-label="Topics"></nav>
 <main class="band"><div class="in">
-<p id="none" class="note" hidden>Upar ke links mein kuch nahi mila. Neeche files wali list dekhein.</p>
-<p class="note">Jin links par "test nahi ho saka" likha hai woh page banate waqt bahar ke server se nahi khule. Ho sakta hai aap ke browser mein khul jayein.</p>
+<p id="none" class="note" hidden>Nothing found. Try another word.</p>
+<p class="note">The links under "Not tested" did not open from our test computer. They may work in your browser.</p>
 <div id="secs"></div>
-<section id="files">
-<div><div class="num" id="fn"></div><h2>PBS ki files</h2><p class="note">Pakistan Bureau of Statistics ki Excel, PDF aur raw data files.</p></div>
-<div>
-<div class="tools">
-<div><label for="fq">File dhoondein</label><input id="fq" type="search" placeholder="Misaal: punjab districts" autocomplete="off"></div>
-<div><label for="ft">Topic</label><select id="ft"><option value="">Sab topics</option></select></div>
-<div><label for="fk">Qisam</label><select id="fk"><option value="">Sab</option><option value="x">Excel</option><option value="p">PDF</option><option value="d">Raw data / ZIP</option></select></div>
-</div>
-<p class="note" id="fc" aria-live="polite"></p>
-<ul id="fl"></ul>
-<button class="btn" id="more" type="button">Aur files dikhayein</button>
-</div></section>
 </div></main>
-<footer class="band"><div class="in note">Yeh sarkari website nahi hai. Yahan sirf public links hain aur asal files unhi websites par hain. Koi link band ho to us ka pata <a href="https://web.archive.org" target="_blank" rel="noopener noreferrer" style="color:inherit">web.archive.org</a> par daal kar purani copy dekhein. List January 2027 mein bani.</div></footer>
+<footer class="band"><div class="in note">This is not a government website. These are only links. The data belongs to the sites that publish it. List checked in January 2027.</div></footer>
 <script src="links.js"></script>
-<script src="files.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const row=(name,sub,url)=>{
-  const li=el('li'),d=el('div'),a=el('a','btn','Kholein');
+  const li=el('li'),d=el('div'),a=el('a','btn','Open');
   d.append(el('b','',name),el('span','',sub));
-  a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Kholein: '+name);
+  a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Open: '+name);
   li.append(d,a);return li};
 const words=s=>s.toLowerCase().split(/\s+/).filter(Boolean);
 const hit=(t,w)=>w.every(x=>t.includes(x));
 const secs=SECTIONS.map(([title,id,links])=>{
   const s=el('section'),h=el('div'),n=el('div','num',links.length),ul=el('ul');
   s.id=id;h.append(n,el('h2','',title));
-  const items=links.map(([a,b,u,x])=>{const li=row(a,b+(x?' · test nahi ho saka':''),u);ul.append(li);return{li,t:(title+' '+a+' '+b+' '+u).toLowerCase()}});
+  const items=links.map(([a,b,u])=>{const li=row(a,b,u);ul.append(li);return{li,t:(title+' '+a+' '+b+' '+u).toLowerCase()}});
   s.append(h,ul);$('secs').append(s);
   const l=el('a','',title);l.href='#'+id;$('nav').append(l);
   return{s,n,items}});
-const fa=el('a','','PBS ki files');fa.href='#files';$('nav').append(fa);
-const kind=f=>/\.xlsx?$/i.test(f)?'x':/\.pdf$/i.test(f)?'p':'d';
-const nice=f=>{let n=f.split('/').pop();try{n=decodeURIComponent(n)}catch{}return n};
-const files=FILES.map(([t,l,f])=>{const n=nice(f);return{t,l:l||n,n,u:BASE+f,k:kind(f),s:(TOPICS[t]+' '+l+' '+n.replace(/[_-]+/g,' ')+' '+n).toLowerCase()}});
-TOPICS.forEach((t,i)=>{const o=el('option','',t);o.value=i;$('ft').append(o)});
-$('fn').textContent=files.length.toLocaleString('en');
-let found=[],shown=0;
-const more=()=>{
-  $('fl').append(...found.slice(shown,shown+50).map(f=>row(f.l,TOPICS[f.t]+(f.l===f.n?'':' · '+f.n),f.u)));
-  shown=Math.min(shown+50,found.length);
-  $('fc').textContent=found.length?found.length.toLocaleString('en')+' files mein se '+shown.toLocaleString('en')+' nazar aa rahi hain':'Koi file nahi mili. Doosra lafz likh kar dekhein.';
-  $('more').hidden=shown>=found.length};
-const filter=()=>{
-  const w=words($('fq').value),t=$('ft').value,k=$('fk').value;
-  found=files.filter(f=>(t===''||f.t===+t)&&(!k||f.k===k)&&hit(f.s,w));
-  shown=0;$('fl').replaceChildren();more()};
 $('q').oninput=()=>{
   const w=words($('q').value);let any=0;
   for(const{s,n,items}of secs){let c=0;for(const i of items){const ok=hit(i.t,w);i.li.hidden=!ok;c+=ok}s.hidden=!c;n.textContent=c;any+=c}
-  $('none').hidden=any>0;$('fq').value=$('q').value;filter()};
-$('fq').oninput=$('ft').onchange=$('fk').onchange=filter;
-$('more').onclick=more;
-filter();
+  $('none').hidden=any>0};
 }
 </script>
 </body>
