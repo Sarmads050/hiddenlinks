@@ -4,6 +4,17 @@ const SECTIONS = [
 ["Balochistan development projects","Every government project, its budget and money spent (2026-27)","https://psdp.pnd.balochistan.gov.pk/"],
 ["Pakistan Stock Exchange data","Share prices, market index and company news","https://dps.psx.com.pk/"],
 ["Pakistan Economy Dashboard","Finance Ministry. The top summary numbers did not load in our test","https://economy.finance.gov.pk/"]]],
+["Census, economy and trade","census",[
+["Census 2023 dashboard","Population and homes, down to village level","https://census23.pbos.gov.pk/"],
+["Census 2023 on a map","Explore census and survey numbers on a map","https://psi.pbos.gov.pk/"],
+["Economic places map (Census 2023)","Shops and businesses by area","https://economic.data.gov.pk/"],
+["Trade: imports and exports","What Pakistan buys and sells, from 2003","https://trade.data.gov.pk/Home/Index"],
+["GDP (size of the economy)","Growth by farming, industry and services","https://na.data.gov.pk/"],
+["Tax collection","Yearly tax collected by FBR","https://na.data.gov.pk/Tax"],
+["Crops","Farm production numbers over the years","https://na.data.gov.pk/Crops/Home"],
+["Village (mouza) census","Crops, water and facilities in villages","https://mc2020.pbos.gov.pk/"]]],
+["Crime","crime",[
+["Crime statistics","Reported crimes by year and province","https://social.data.gov.pk/"]]],
 ["Education","education",[
 ["Household survey: home page","Education, health and housing numbers. Press Skip if a form appears","https://pslm-sdgs.data.gov.pk/"],
 ["Household survey: education","Compare provinces on education","https://pslm-sdgs.data.gov.pk/education/index"],
@@ -42,5 +53,10 @@ const SECTIONS = [
 ["Electricity load management","Power supply by company","https://www.pitc.com.pk/index.php/load-management-dashboard"],
 ["KP open data","Khyber Pakhtunkhwa datasets","https://opendata.kp.gov.pk/"],
 ["State Bank EasyData","Money sent home, prices and more","https://easydata.sbp.org.pk"],
-["State Bank Data Matrix","Find official economic data","https://datamatrix.sbp.org.pk/"]]]
+["State Bank Data Matrix","Find official economic data","https://datamatrix.sbp.org.pk/"],
+["PMD live rain radar","Islamabad and Karachi radar. The site checks that you are a person","https://radar.weather.gov.pk/"],
+["Flood office rain radar","Rain radar pictures","https://ffd.pmd.gov.pk/radar"],
+["Earthquake centre","National seismic monitoring","https://seismic.pmd.gov.pk/"],
+["Crop market prices (Punjab)","Daily mandi rates","https://www.amis.pk/"],
+["Workers going abroad","Overseas employment numbers","https://beoe.gov.pk/"]]]
 ];
