@@ -10,11 +10,18 @@ const SECTIONS = [
 ["Economic places map (Census 2023)","Shops and businesses by area","https://economic.data.gov.pk/"],
 ["Trade: imports and exports","What Pakistan buys and sells, from 2003","https://trade.data.gov.pk/Home/Index"],
 ["GDP (size of the economy)","Growth by farming, industry and services","https://na.data.gov.pk/"],
+["GDP every 3 months","Latest quarterly growth","https://na.data.gov.pk/GDP/QNA"],
+["GDP: Pakistan and the world","Compare countries by year","https://na.data.gov.pk/GDP/Global"],
 ["Tax collection","Yearly tax collected by FBR","https://na.data.gov.pk/Tax"],
 ["Crops","Farm production numbers over the years","https://na.data.gov.pk/Crops/Home"],
 ["Village (mouza) census","Crops, water and facilities in villages","https://mc2020.pbos.gov.pk/"]]],
+["Ships and ports","ships",[
+["Port Qasim: daily shipping","Ships loading and leaving in the last 24 hours","https://www.pqa.gov.pk/pqa/portoperation/DailyShippingProgram"],
+["Port Qasim: ships waiting","Ships outside the port and their cargo","https://www.pqa.gov.pk/pqa/portoperation/ShipsAtOuterAnchorage"],
+["Port Qasim: ships expected","Ships that will arrive","https://www.pqa.gov.pk/pqa/portoperation/ExpectedShipArrivalAtOuterAnchorage"]]],
 ["Crime","crime",[
-["Crime statistics","Reported crimes by year and province","https://social.data.gov.pk/"]]],
+["Crime statistics","Reported crimes by year and province","https://social.data.gov.pk/"],
+["Crime since 1980","Yearly chart of reported crimes","https://social.data.gov.pk/Home/TimeSeries"]]],
 ["Education","education",[
 ["Household survey: home page","Education, health and housing numbers. Press Skip if a form appears","https://pslm-sdgs.data.gov.pk/"],
 ["Household survey: education","Compare provinces on education","https://pslm-sdgs.data.gov.pk/education/index"],
@@ -58,5 +65,8 @@ const SECTIONS = [
 ["Flood office rain radar","Rain radar pictures","https://ffd.pmd.gov.pk/radar"],
 ["Earthquake centre","National seismic monitoring","https://seismic.pmd.gov.pk/"],
 ["Crop market prices (Punjab)","Daily mandi rates","https://www.amis.pk/"],
-["Workers going abroad","Overseas employment numbers","https://beoe.gov.pk/"]]]
+["Workers going abroad","Overseas employment numbers","https://beoe.gov.pk/"],
+["Karachi Port: ships at port","Blocked our test computer","https://kpt.gov.pk/pages/54/ship-on-port"],
+["Karachi Port: statistics","Cargo and ship numbers","https://kpt.gov.pk/pages/21/port-statistics"],
+["Climate change dashboards","Ministry of Climate Change","https://mocc.gov.pk/Detail/Zjg5OGI3NjgtYjA2NS00YTgyLWEyYTAtZjcxY2IzYWZlN2Q5"]]]
 ];
